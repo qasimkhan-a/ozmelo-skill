@@ -128,7 +128,14 @@ over the phone in the preview and the export alike (schema and defaults in
 text `size` are fractions of the tile width. A sticker `src` is a file the
 Studio saved under `ozmelo.stickers/` beside the config (POST an image to
 `/api/stickers` to add one); in a cloud project it is the uploaded sticker
-image's id. Never point `src` outside the project. Up to 20 layers per scene.
+image's id. Never point `src` outside the project. A `{ "kind": "art", "art": "burst" }`
+layer is one of Studio's built-in stickers (Pro), with
+optional `text` per locale and a `#RRGGBB` `color`; never put an award, rating or ranking
+on one unless the user confirms the app really earned it. Keys:
+`burst`, `seal`, `round`, `pill`, `outline-pill`, `tag`, `bubble`, `shield`, `ribbon`,
+`flag`, `bookmark`, `slant`, `laurel`, `laurel-star`, `medal`, `trophy`, `crown`,
+`arrow-curve`, `arrow-loop`, `arrow-straight`, `chevrons`, `star`, `sparkles`, `heart`,
+`bolt`, `flame`, `check`, `ring`, `rays`, `confetti`. Up to 20 layers per scene.
 
 ## AI captions
 
