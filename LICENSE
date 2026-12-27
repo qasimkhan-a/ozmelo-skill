@@ -1,0 +1,29 @@
+Ozmelo Proprietary License
+
+Copyright (c) 2026 Ozmelo. All rights reserved.
+
+This software, including its source code, command-line tool, Studio app, cloud
+API, Claude Code plugin, agent skill and documentation (the "Software"), is the
+property of Ozmelo and is licensed, not sold.
+
+1. Use. You may use the Software only while you hold an active Ozmelo Pro
+   subscription, and only as permitted by the Ozmelo terms of service.
+
+2. Restrictions. Unless Ozmelo gives you written permission, you may not:
+   (a) copy, modify, merge, publish, distribute, sublicense, rent or sell the
+       Software or any part of it;
+   (b) remove, disable or work around its sign-in, plan or licence checks; or
+   (c) use the Software to build or offer a competing product or service.
+
+3. Third-party material. Parts of the Software are provided by third parties
+   under their own licenses, listed in THIRD_PARTY_NOTICES.md. Nothing in this
+   license limits your rights under those licenses for that material.
+
+4. Termination. This license ends automatically if you break its terms or your
+   subscription ends. You must then stop using the Software.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+   A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL OZMELO BE LIABLE
+   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS
+   USE.

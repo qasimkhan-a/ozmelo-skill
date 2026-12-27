@@ -1,0 +1,8 @@
+{
+  "name": "ozmelo",
+  "version": "0.3.1",
+  "description": "Create and edit mobile store screenshots from images or connected Android phones with Ozmelo Studio.",
+  "homepage": "https://ozmelo.com",
+  "license": "Proprietary",
+  "keywords": ["app-store", "screenshots", "ios", "argent"]
+}

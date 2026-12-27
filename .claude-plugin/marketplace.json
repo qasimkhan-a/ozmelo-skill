@@ -1,0 +1,14 @@
+{
+  "name": "ozmelo",
+  "owner": {
+    "name": "Ozmelo"
+  },
+  "plugins": [
+    {
+      "name": "ozmelo",
+      "source": "./",
+      "description": "Create and edit mobile store screenshots with Ozmelo Studio.",
+      "category": "productivity"
+    }
+  ]
+}
