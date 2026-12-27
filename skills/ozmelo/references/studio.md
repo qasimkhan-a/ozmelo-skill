@@ -132,7 +132,8 @@ then Apply or Discard. There is currently no custom prompt box, AI layout editor
 or automatic rewriting of screenshot pixels. Language-selection and translation
 controls were removed from Studio; existing saved locale data remains supported.
 
-In cloud Studio each AI caption costs the user one AI credit (the button shows how
+In cloud Studio AI captions are part of Pro (a free account sees the button locked), and
+each one costs the user one AI credit (the button shows how
 many are left). When they run out, tell the user and show the "Get more credits" link;
 never buy credits or change plans for them.
 
