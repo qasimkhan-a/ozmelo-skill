@@ -53,6 +53,9 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
 - Click the screenshot image inside the preview to pan, zoom, scroll, replace,
   or reset the image inside the phone. **Save image** commits that crop. This is
   separate from moving the whole phone within the artwork.
+- In cloud projects the bin icon above a screenshot deletes it, and **Delete N**
+  in the canvas toolbar deletes the selected ones, after a confirmation. This is
+  permanent, Undo does not restore it, and a project keeps at least one screenshot.
 - The phone-model picker includes Samsung, Pixel, and iPhone designs. These are
   schematic frames; choosing one changes artwork, not the connected device.
 - Templates include Focus, Launch, Walkthrough, Gallery, Duet, Momentum,
@@ -127,17 +130,26 @@ over the phone in the preview and the export alike (schema and defaults in
 ```
 
 `x`/`y` are the box's top-left as fractions of the tile (-0.5..1.5); `width` and
-text `size` are fractions of the tile width. A sticker `src` is a file the
-Studio saved under `ozmelo.stickers/` beside the config (POST an image to
-`/api/stickers` to add one); in a cloud project it is the uploaded sticker
-image's id. Never point `src` outside the project. A `{ "kind": "art", "art": "burst" }`
-layer is one of Studio's built-in stickers (Pro), with
-optional `text` per locale and a `#RRGGBB` `color`; never put an award, rating or ranking
-on one unless the user confirms the app really earned it. Keys:
-`burst`, `seal`, `round`, `pill`, `outline-pill`, `tag`, `bubble`, `shield`, `ribbon`,
-`flag`, `bookmark`, `slant`, `laurel`, `laurel-star`, `medal`, `trophy`, `crown`,
-`arrow-curve`, `arrow-loop`, `arrow-straight`, `chevrons`, `star`, `sparkles`, `heart`,
-`bolt`, `flame`, `check`, `ring`, `rays`, `confetti`. Up to 20 layers per scene.
+text `size` are fractions of the tile width. A sticker `src` is a file the Studio
+saved under `ozmelo.stickers/` beside the config (POST an image to `/api/stickers`
+to add one); in a cloud project it is the uploaded sticker image's id. Never point
+`src` outside the project. A `{ "kind": "art", "art": "burst" }` layer is one of
+Studio's built-in stickers (Pro), with optional `text` per locale and a `#RRGGBB`
+`color`; never put an award, rating or ranking on one unless the user confirms the
+app really earned it. Keys: `burst`, `seal`, `round`, `pill`, `outline-pill`, `tag`,
+`bubble`, `shield`, `ribbon`, `flag`, `bookmark`, `slant`, `laurel`, `laurel-star`,
+`medal`, `trophy`, `crown`, `arrow-curve`, `arrow-loop`, `arrow-straight`,
+`chevrons`, `star`, `sparkles`, `heart`, `bolt`, `flame`, `check`, `ring`, `rays`,
+`confetti`, `pow`, `ticket`, `note`, `chip-ai`, `thought`, `toggle`, `stamp`,
+`banner`, `arrow-down`, `arrow-both`, `arrow-spring`, `cursor`, `underline`,
+`cross`, `flower`, `hearts`, `face-smile`, `face-grin`, `face-joy`, `face-blush`,
+`face-wink`, `face-love`, `face-star`, `face-cool`, `face-kiss`, `face-wow`,
+`face-tongue`, `face-think`, `face-nerd`, `face-sleep`, `face-cry`, `face-party`,
+`face-angry`, `face-robot`, `thumbs-up`, `clap-hand`, `eyes`, `hundred`, `rocket`,
+`gift`, `bell`, `bulb`, `target`, `gem`, `money`, `money-bag`, `chart`, `lock`,
+`key`, `calendar`, `clock`, `camera`, `music`, `pin`, `globe`, `coffee`, `sun`,
+`moon`, `cloud`, `rainbow`, `balloon`, `popper`, `search`, `game`, `cart`, `chat`,
+`book`, `dumbbell`, `pizza`, `ghost`, `paw`, `plane`. Up to 20 layers per scene.
 
 ## AI captions
 
