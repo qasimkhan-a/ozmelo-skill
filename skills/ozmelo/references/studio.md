@@ -94,7 +94,8 @@ y moves down. Font weight is normalized to hundreds between 100 and 900. Default
 are headline 700 and subtitle 400. Text scale is 0.5–2; colors are six-digit hex.
 `style.design` picks a ready-made caption design (Pro): `highlight`, `two-colour`,
 `marker`, `underline`, `label`, `elegant`, `outline`, `pop`, `blocks`, `handwritten`,
-`poster` or `bubble`. It brings its own fonts and colours, which `headlineFont`,
+`poster`, `bubble`, `gradient`, `ocean`, `neon`, `circled`, `wavy`, `slanted`, `torn`,
+`cut-out`, `retro`, `editorial`, `code` or `script`. It brings its own fonts and colours, which `headlineFont`,
 `headlineColor` and the other style fields override. `accent` (`#RRGGBB`) recolours it,
 `highlight` names the title words it marks (the longest word when unset), and `label` is
 the pill text of the `label` design. Never put an award, rating or ranking the app has not
