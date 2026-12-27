@@ -92,7 +92,8 @@ Use actual scene IDs and existing locale keys, not these placeholders. Caption
 of tile width/height added to template placement. Positive x moves right; positive
 y moves down. Font weight is normalized to hundreds between 100 and 900. Defaults
 are headline 700 and subtitle 400. Text scale is 0.5–2; colors are six-digit hex.
-`style.design` picks a ready-made caption design (Pro): `highlight`, `two-colour`,
+`style.place: "auto"` (set by AI captions) centres the caption in its space and lets a
+short one grow; `x`/`y` then shift it from there. `style.design` picks a ready-made caption design (Pro): `highlight`, `two-colour`,
 `marker`, `underline`, `label`, `elegant`, `outline`, `pop`, `blocks`, `handwritten`,
 `poster`, `bubble`, `gradient`, `ocean`, `neon`, `circled`, `wavy`, `slanted`, `torn`,
 `cut-out`, `retro`, `editorial`, `code` or `script`. It brings its own fonts and colours, which `headlineFont`,
