@@ -142,14 +142,9 @@ app really earned it. Keys: `burst`, `seal`, `round`, `pill`, `outline-pill`, `t
 `chevrons`, `star`, `sparkles`, `heart`, `bolt`, `flame`, `check`, `ring`, `rays`,
 `confetti`, `pow`, `ticket`, `note`, `chip-ai`, `thought`, `toggle`, `stamp`,
 `banner`, `arrow-down`, `arrow-both`, `arrow-spring`, `cursor`, `underline`,
-`cross`, `flower`, `hearts`, `face-smile`, `face-grin`, `face-joy`, `face-blush`,
-`face-wink`, `face-love`, `face-star`, `face-cool`, `face-kiss`, `face-wow`,
-`face-tongue`, `face-think`, `face-nerd`, `face-sleep`, `face-cry`, `face-party`,
-`face-angry`, `face-robot`, `thumbs-up`, `clap-hand`, `eyes`, `hundred`, `rocket`,
-`gift`, `bell`, `bulb`, `target`, `gem`, `money`, `money-bag`, `chart`, `lock`,
-`key`, `calendar`, `clock`, `camera`, `music`, `pin`, `globe`, `coffee`, `sun`,
-`moon`, `cloud`, `rainbow`, `balloon`, `popper`, `search`, `game`, `cart`, `chat`,
-`book`, `dumbbell`, `pizza`, `ghost`, `paw`, `plane`. Up to 20 layers per scene.
+`cross`, `flower`, `hearts`.
+There are also 353 emojis, such as `emoji-rocket`: see [Emoji keys](emojis.md). Up to 20
+layers per scene.
 
 ## AI captions
 
