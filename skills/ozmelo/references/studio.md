@@ -95,15 +95,23 @@ Use actual scene IDs and existing locale keys, not these placeholders. Caption
 of tile width/height added to template placement. Positive x moves right; positive
 y moves down. Font weight is normalized to hundreds between 100 and 900. Defaults
 are headline 700 and subtitle 400. Text scale is 0.5–2; colors are six-digit hex.
-`style.place: "auto"` (set by AI captions) centres the caption in its space and lets a
-short one grow; `x`/`y` then shift it from there. `style.design` picks a ready-made caption design (Pro): `highlight`, `two-colour`,
-`marker`, `underline`, `label`, `elegant`, `outline`, `pop`, `blocks`, `handwritten`,
-`poster`, `bubble`, `gradient`, `ocean`, `neon`, `circled`, `wavy`, `slanted`, `torn`,
-`cut-out`, `retro`, `editorial`, `code` or `script`. It brings its own fonts and colours, which `headlineFont`,
-`headlineColor` and the other style fields override. `accent` (`#RRGGBB`) recolours it,
-`highlight` names the title words it marks (the longest word when unset), and `label` is
-the pill text of the `label` design. Never put an award, rating or ranking the app has not
-earned in a label or caption; the stores reject it.
+`style.place: "auto"` (set by AI captions) centres the caption in its space and lets
+a short one grow; `x`/`y` then shift it from there. `style.design` picks a
+ready-made caption design (Pro): `highlight`, `two-colour`, `marker`, `underline`,
+`label`, `elegant`, `outline`, `pop`, `blocks`, `handwritten`, `poster`, `bubble`,
+`gradient`, `ocean`, `neon`, `circled`, `wavy`, `slanted`, `torn`, `cut-out`,
+`retro`, `editorial`, `code` or `script`; or a whole-letter effect: `fx-vlog`,
+`fx-double`, `fx-sticker`, `fx-3d`, `fx-3d-white`, `fx-comic`, `fx-arcade`,
+`fx-level-up`, `fx-chrome`, `fx-gold`, `fx-rose-gold`, `fx-fire`, `fx-ice`,
+`fx-neon-sign`, `fx-neon-tube`, `fx-glitch`, `fx-echo`, `fx-seventies`, `fx-candy`,
+`fx-colour-words`, `fx-sunset`, `fx-aurora`, `fx-bubblegum`, `fx-hollow`,
+`fx-split`, `fx-stripes`, `fx-slime`, `fx-cinema`, `fx-headline`, `fx-cotton`
+(`fx-neon-sign` and `fx-neon-tube` need a dark background). It brings its own fonts
+and colours, which `headlineFont`, `headlineColor` and the other style fields
+override. `accent` (`#RRGGBB`) recolours it, `highlight` names the title words it
+marks (the longest word when unset), and `label` is the pill text of the `label`
+design. Never put an award, rating or ranking the app has not earned in a label or
+caption; the stores reject it.
 `imagePlacements` stores image crops independently; read `src/image-placement.ts`
 for its schema before modifying it. `phoneFinish` recolours the phone frame
 (`silver`, `dark`, `orange`, or any `#RRGGBB` colour; omit it for the model's own
