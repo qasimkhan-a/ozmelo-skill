@@ -142,6 +142,8 @@ strip, or write a sequence when the user describes the rhythm they want
 | `offset` | left-aligned copy, device pushed bottom right | |
 | `tilt` | copy on top, device tilted off the bottom | |
 | `tilt-right` | left-aligned copy, device tilted into the bottom right | |
+| `tilt-below` | tilted device hanging from the top, copy underneath | |
+| `closeup` | left-aligned copy, one very large device cropped by the edges | |
 | `duo` | two screens, the second smaller and behind | a second capture |
 | `duo-tilt` | two tilted screens stepping diagonally | a second capture |
 | `panorama` | two tiles, copy left, one big tilted device across the seam | takes 2 of the 10 slots |

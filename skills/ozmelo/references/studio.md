@@ -36,7 +36,7 @@ configs are used for rendering; image projects do not need runnable capture flow
 
 ## Editing
 
-Design Tools is in the sidebar alongside backgrounds, fonts, and templates.
+Design Tools is in the sidebar alongside backgrounds, fonts, templates and layouts.
 Choose an image by thumbnail to edit its headline/subtitle and styling.
 
 - Headline/subtitle fonts and weights are independent. Poppins includes Regular,
@@ -58,9 +58,33 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
   permanent, Undo does not restore it, and a project keeps at least one screenshot.
 - The phone-model picker includes Samsung, Pixel, and iPhone designs. These are
   schematic frames; choosing one changes artwork, not the connected device.
-- Templates include Focus, Launch, Walkthrough, Gallery, Duet, Momentum,
+- **Layouts** in Studio are the CLI's `--template` keys. They include Focus, Launch, Walkthrough, Gallery, Duet, Momentum,
   Editorial, Showcase, Magazine, Storyboard, and Dynamic. Basic uses one layout.
-  Templates change layout sequences, not the app's captured content.
+  They change layout sequences, not the app's captured content.
+
+- **Templates** in Studio (Pro) are the 100 ready-made designs. They restyle every screenshot in one click: colours and
+  drawn shapes, caption design, layouts and phone colour. Captions, stickers and
+  images stay, and everything can still be changed. From the command line, add
+  `--design <key>` to `ozmelo frame`, `push` or `all`; `ozmelo help` lists the keys.
+  Offer two or three that suit the app's mood and colours rather than the whole list.
+  Picking a background afterwards removes the design's colours and shapes.
+
+- **Devices** are iPhone, iPad, Android phone and Android tablet (tablets are Pro), each upright or
+  in **Landscape**. Phone and tablet screenshots need separate projects: Apple requires 13-inch
+  iPad screenshots of the iPad app, not phone captures in an iPad frame. In the sidecar these are
+  `phoneModel` (`ipad-pro-13`, `ipad-pro-11`, `ipad-air-13`, `ipad-air-11`, `ipad-11`, `ipad-mini`,
+  `galaxy-tab-s11-ultra`, `galaxy-tab-s11`, `galaxy-tab-s10-fe`, `pixel-tablet`, `oneplus-pad-3`,
+  `xiaomi-pad-7`, `lenovo-idea-tab-pro`) and `"landscape": true`.
+- **3D angle** under Frame (Pro, phones but not tablets) turns the phone in space, with its
+  real thickness, buttons, charging port and speakers: ready angles (**Port left** and **Port right**
+  show the port), a phone to drag, and three sliders. It changes the selected screenshots, or all of them. **Turn 3D** on a
+  selected screenshot does the same by dragging. In the sidecar it is `phoneTurn` and `phoneTilt`
+  (-60 to 60 degrees) and `phoneRoll` (-90 to 90) in a scene's `style`. The hand is hidden on a
+  turned phone.
+- **Banner**, **Mockups** and **App icon** under Add make the 1024 × 500 Google Play feature graphic,
+  phone pictures with a clear or coloured background, and 1024/512 px app icons (Pro). An agent
+  makes the banner with `ozmelo banner --headline "…" --subhead "…" --style right`
+  (`right`, `pair`, `sides` or `text`), written to `out/banner/<locale>/feature-graphic.png`.
 
 ### Saved values
 
@@ -112,6 +136,8 @@ override. `accent` (`#RRGGBB`) recolours it, `highlight` names the title words i
 marks (the longest word when unset), and `label` is the pill text of the `label`
 design. Never put an award, rating or ranking the app has not earned in a label or
 caption; the stores reject it.
+`backdrop` is the ready-made design whose colours and shapes fill the tiles; it sets
+only those, so use `--design` or Studio to apply the whole look.
 `imagePlacements` stores image crops independently; read `src/image-placement.ts`
 for its schema before modifying it. `phoneFinish` recolours the phone frame
 (`silver`, `dark`, `orange`, or any `#RRGGBB` colour; omit it for the model's own
@@ -156,12 +182,16 @@ layers per scene.
 
 ## AI captions
 
-The canvas **AI captions** button opens and focuses the sidebar AI section. It
-does not immediately make a paid request. **Suggest captions with AI** sends the
-selected screenshot and current captions to the configured provider. Users review
-then Apply or Discard. There is currently no custom prompt box, AI layout editor,
-or automatic rewriting of screenshot pixels. Language-selection and translation
-controls were removed from Studio; existing saved locale data remains supported.
+The **AI captions** button, on the canvas and under **Text** in the sidebar, starts at once: it
+sends every screenshot with its current captions to the configured provider, writes a title and
+subtitle for each, places the text, and then offers three looks. It costs one credit per
+screenshot (Pro), **Cancel** stops it, and Undo brings the old captions back. There is no custom
+prompt box, and screenshot pixels are never changed.
+The language buttons under **Text** show, add (**+**) and remove the project's languages. Adding
+one can translate the first language's captions with AI (Pro, one credit per language, not per
+screenshot). Check the wording with a native speaker when it matters. An agent can also write
+translations itself into `copy.<scene>.headline.<locale>` and list the codes in `locales`; the
+export has one folder per language. Right-to-left languages and Thai are not offered yet.
 
 In cloud Studio AI captions are part of Pro (a free account sees the button locked), and
 each one costs the user one AI credit (the button shows how
