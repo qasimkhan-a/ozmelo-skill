@@ -62,7 +62,7 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
   Editorial, Showcase, Magazine, Storyboard, and Dynamic. Basic uses one layout.
   They change layout sequences, not the app's captured content.
 
-- **Templates** in Studio (Pro) are the 500 ready-made designs. They restyle every screenshot in one click: colours and
+- **Templates** in Studio (Pro) are the 1,010 ready-made designs. They restyle every screenshot in one click: colours and
   drawn shapes, caption design, layouts and phone colour. Captions, stickers and
   images stay, and everything can still be changed. From the command line, add
   `--design <key>` to `ozmelo frame`, `push` or `all`; `ozmelo help` lists the keys.
@@ -70,6 +70,10 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
   some of them turn the phone in 3D.
   A hundred are made for a kind of app or a season: food, fitness, travel, kids, music, seasons,
   retro, patterns, money and work, and space.
+  Three hundred and sixty are art styles, ten of each, such as stained glass, watercolour, low
+  poly, Bauhaus, Art Deco, tartan, knitwear, skylines, pixel scenes, star maps and fireworks.
+  A hundred and fifty more are themes: love, sports, coffee, sweets, camping, tools, security,
+  chat, news, sleep, farm, science, party, winter and spooky.
   Offer two or three that suit the app's mood and colours rather than the whole list.
   Picking a background afterwards removes the design's colours and shapes.
 
