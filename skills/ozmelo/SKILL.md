@@ -59,7 +59,7 @@ Studio's + dialog at the top right; inside a project, Projects and dark mode are
 the menu next to it.
 
 Read [Studio workflows](references/studio.md) for imports, capture, editing,
-AI captions, project storage, and exports.
+AI Design, project storage, and exports.
 
 ## Pick the input workflow
 

@@ -6,7 +6,7 @@ Open `/studio` on the local server. Projects opens the project dialog; + opens
 imports. Clicking outside the dialog or its close button dismisses it, with a
 pending-work warning when needed. Projects can be renamed, duplicated, or deleted.
 
-- Screenshot imports accept PNG/JPEG/WebP: 20 images per project, 10 MB per
+- Screenshot imports accept PNG/JPEG/WebP: 50 images per cloud project (20 per local import), 10 MB per
   image, 60 MB total per upload. Adding images preserves existing designs.
 - Cloud Studio (studio.ozmelo.com) captures APKs too, from the projects dialog's
   **Capture an Android app** panel: Chrome or Edge on a computer connects to the
@@ -62,20 +62,32 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
   Editorial, Showcase, Magazine, Storyboard, and Dynamic. Basic uses one layout.
   They change layout sequences, not the app's captured content.
 
-- **Templates** in Studio (Pro) are the 100 ready-made designs. They restyle every screenshot in one click: colours and
+- **Templates** in Studio (Pro) are the 500 ready-made designs. They restyle every screenshot in one click: colours and
   drawn shapes, caption design, layouts and phone colour. Captions, stickers and
   images stay, and everything can still be changed. From the command line, add
   `--design <key>` to `ozmelo frame`, `push` or `all`; `ozmelo help` lists the keys.
+  Seventy are premium styles: Keynote (clean product-launch looks), Glass, Clay, Soft UI and Bold;
+  some of them turn the phone in 3D.
+  A hundred are made for a kind of app or a season: food, fitness, travel, kids, music, seasons,
+  retro, patterns, money and work, and space.
   Offer two or three that suit the app's mood and colours rather than the whole list.
   Picking a background afterwards removes the design's colours and shapes.
 
-- **Devices** are iPhone, iPad, Android phone and Android tablet (tablets are Pro), each upright or
-  in **Landscape**. Phone and tablet screenshots need separate projects: Apple requires 13-inch
+- **Devices** are iOS (iPhone), Android phone, iPad, Android tablet and laptop (tablets and laptops
+  are Pro). Phones and tablets are upright or in **Landscape**; a laptop is always wide, takes wide
+  screenshots of a website or a Mac app, and exports at 2880 × 1800 for the Mac App Store. Phone,
+  tablet and laptop screenshots need separate projects: Apple requires 13-inch
   iPad screenshots of the iPad app, not phone captures in an iPad frame. In the sidecar these are
   `phoneModel` (`ipad-pro-13`, `ipad-pro-11`, `ipad-air-13`, `ipad-air-11`, `ipad-11`, `ipad-mini`,
   `galaxy-tab-s11-ultra`, `galaxy-tab-s11`, `galaxy-tab-s10-fe`, `pixel-tablet`, `oneplus-pad-3`,
-  `xiaomi-pad-7`, `lenovo-idea-tab-pro`) and `"landscape": true`.
-- **3D angle** under Frame (Pro, phones but not tablets) turns the phone in space, with its
+  `xiaomi-pad-7`, `lenovo-idea-tab-pro`, `macbook-pro-proled-14`,
+  `macbook-pro-proled-16`, `macbook-pro-14`, `macbook-pro-16`, `macbook-air-13`, `macbook-air-15`,
+  `macbook-neo`, `dell-xps-14`, `dell-xps-16`, `surface-laptop-8-13`, `surface-laptop-8-15`,
+  `thinkpad-x1-carbon`, `zenbook-s14`, `galaxy-book6-pro-14`, `galaxy-book6-pro-16`,
+  `omnibook-ultra-14`) and `"landscape": true`.
+- **3D angle** under Frame (Pro, phones and laptops but not tablets) turns the device in space. A laptop
+  shows its keys, trackpad and ports, best from above: `phoneTurn` 30 with `phoneTilt` -26 (a laptop's
+  tilt goes no higher than 6). A phone turns with its
   real thickness, buttons, charging port and speakers: ready angles (**Port left** and **Port right**
   show the port), a phone to drag, and three sliders. It changes the selected screenshots, or all of them. **Turn 3D** on a
   selected screenshot does the same by dragging. In the sidecar it is `phoneTurn` and `phoneTilt`
@@ -85,6 +97,13 @@ Choose an image by thumbnail to edit its headline/subtitle and styling.
   phone pictures with a clear or coloured background, and 1024/512 px app icons (Pro). An agent
   makes the banner with `ozmelo banner --headline "…" --subhead "…" --style right`
   (`right`, `pair`, `sides` or `text`), written to `out/banner/<locale>/feature-graphic.png`.
+- **Phone video** under Add (Pro to download; phones, upright projects) makes a silent MP4 of the
+  screenshots on a moving 3D phone: eight templates, tall, square or wide, with the user's own
+  text and colours. It is made in the browser, so only the user can save it; there is no command
+  for it. It is for social posts, a website or YouTube (Google Play); never offer it as an App
+  Store preview, which must be a plain screen recording.
+- **Laptop video** takes its place in a laptop project, with four templates: Lid opens, Laptop with
+  phone (add the phone's screenshot from the computer), Page tour and Gentle loop.
 
 ### Saved values
 
@@ -119,7 +138,7 @@ Use actual scene IDs and existing locale keys, not these placeholders. Caption
 of tile width/height added to template placement. Positive x moves right; positive
 y moves down. Font weight is normalized to hundreds between 100 and 900. Defaults
 are headline 700 and subtitle 400. Text scale is 0.5–2; colors are six-digit hex.
-`style.place: "auto"` (set by AI captions) centres the caption in its space and lets
+`style.place: "auto"` (set by AI Design) centres the caption in its space and lets
 a short one grow; `x`/`y` then shift it from there. `style.design` picks a
 ready-made caption design (Pro): `highlight`, `two-colour`, `marker`, `underline`,
 `label`, `elegant`, `outline`, `pop`, `blocks`, `handwritten`, `poster`, `bubble`,
@@ -141,7 +160,8 @@ only those, so use `--design` or Studio to apply the whole look.
 `imagePlacements` stores image crops independently; read `src/image-placement.ts`
 for its schema before modifying it. `phoneFinish` recolours the phone frame
 (`silver`, `dark`, `orange`, or any `#RRGGBB` colour; omit it for the model's own
-colour). `phoneModel`,
+colour). The iPhone 18 Pro (`iphone-18-pro`) and 18 Pro Max (`iphone-18-pro-max`) come in Burgundy (omit it), Glacier
+(`#a5b5cb`), Silver (`silver`) and Black (`dark`). `phoneModel`,
 `phoneFinish`, `order`, `sceneLayouts`, and other fields must be preserved when
 making a caption-only edit.
 
@@ -180,12 +200,14 @@ app really earned it. Keys: `burst`, `seal`, `round`, `pill`, `outline-pill`, `t
 There are also 353 emojis, such as `emoji-rocket`: see [Emoji keys](emojis.md). Up to 20
 layers per scene.
 
-## AI captions
+## AI Design
 
-The **AI captions** button, on the canvas and under **Text** in the sidebar, starts at once: it
-sends every screenshot with its current captions to the configured provider, writes a title and
-subtitle for each, places the text, and then offers three looks. It costs one credit per
-screenshot (Pro), **Cancel** stops it, and Undo brings the old captions back. There is no custom
+The **AI Design** button on the canvas starts at once: it sends the first ten screenshots with
+their current captions to the configured provider, writes a title and subtitle for each, and
+offers six ready-made designs that suit the app's subject and colour, with three title styles. A
+project that still has its starting look gets the best design at once. It costs one credit per
+screenshot (Pro). **Cancel**, or a failure, keeps the finished screenshots and offers to continue
+with the rest; Undo brings the old look back. There is no custom
 prompt box, and screenshot pixels are never changed.
 The language buttons under **Text** show, add (**+**) and remove the project's languages. Adding
 one can translate the first language's captions with AI (Pro, one credit per language, not per
@@ -193,7 +215,7 @@ screenshot). Check the wording with a native speaker when it matters. An agent c
 translations itself into `copy.<scene>.headline.<locale>` and list the codes in `locales`; the
 export has one folder per language. Right-to-left languages and Thai are not offered yet.
 
-In cloud Studio AI captions are part of Pro (a free account sees the button locked), and
+In cloud Studio AI Design is part of Pro (a free account sees the button locked), and
 each one costs the user one AI credit (the button shows how
 many are left). When they run out, tell the user and show the "Get more credits" link;
 never buy credits or change plans for them.

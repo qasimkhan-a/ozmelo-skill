@@ -128,6 +128,16 @@ scene list repeats. Built-ins:
 | `gallery` | minimal, hero, minimal, copy-below, minimal |
 | `duet` | duo, classic, duo-tilt, copy-below, duo |
 | `momentum` | tilt-right, tilt, classic, duo-tilt, hero |
+| `calm` | airy, classic, airy, copy-below, airy |
+| `compare` | side-by-side, classic, side-by-side, hero-below, airy |
+| `zigzag` | tilt-left, tilt-right, tilt-left, tilt-right, hero |
+| `zoom` | closeup, closeup-below, hero, closeup, closeup-below |
+| `top-down` | hero-below, duo-below, copy-below, closeup-below, tilt-below |
+| `story` | panorama, airy, panorama-below, hero, minimal |
+| `dive-in` | dive, hero, fan, classic, dive |
+| `cards` | fan, side-by-side, duo-below, duo-tilt, fan |
+| `sway` | offset, offset-left, offset, offset-left, minimal |
+| `mixtape` | fan, hero-below, dive, side-by-side, closeup |
 
 Precedence per scene: `scenes[].layout`, then the template's entry, then
 `theme.layout`, then `classic`. Default to `editorial` for a 4 to 5 scene
@@ -139,21 +149,31 @@ strip, or write a sequence when the user describes the rhythm they want
 | `classic` | centred copy above a centred device (default) | |
 | `copy-below` | device hanging from the top, copy underneath | |
 | `hero` | copy on top, large device running off the bottom | |
+| `hero-below` | large device hanging off the top edge, copy underneath | |
 | `offset` | left-aligned copy, device pushed bottom right | |
+| `offset-left` | left-aligned copy, device pushed bottom left | |
 | `tilt` | copy on top, device tilted off the bottom | |
 | `tilt-right` | left-aligned copy, device tilted into the bottom right | |
+| `tilt-left` | left-aligned copy, device tilted into the bottom left | |
 | `tilt-below` | tilted device hanging from the top, copy underneath | |
+| `dive` | left-aligned copy, a big device at a steep angle | |
 | `closeup` | left-aligned copy, one very large device cropped by the edges | |
+| `closeup-below` | one very large device cropped by the edges, copy underneath | |
 | `duo` | two screens, the second smaller and behind | a second capture |
 | `duo-tilt` | two tilted screens stepping diagonally | a second capture |
+| `duo-below` | two screens hanging from the top, copy underneath | a second capture |
+| `side-by-side` | two whole screens of the same size | a second capture |
+| `fan` | two screens opening like a hand of cards | a second capture |
 | `panorama` | two tiles, copy left, one big tilted device across the seam | takes 2 of the 10 slots |
+| `panorama-below` | two tiles, one big tilted device hanging across the seam, copy at the bottom left | takes 2 of the 10 slots |
 | `panorama-duo` | two tiles sharing a headline, a screen each side | a second capture, 2 slots |
 | `minimal` | no copy, a large centred device | |
+| `airy` | a smaller whole device with plenty of room around it | |
 
 Two-screen layouts borrow the next scene's capture unless the scene sets
 `secondScene`. Choosing: lead with `classic`, `hero` or a `panorama` pair,
-since the first two tiles are what most visitors see. Use `duo` with
-`secondScene` for a list-and-detail pair. Keep tilted tiles to one in a row, and `minimal` for a
+since the first two tiles are what most visitors see. Use `duo`
+or `side-by-side` with `secondScene` for a list-and-detail pair. Keep tilted tiles to one in a row, and `minimal` for a
 breather mid-strip. Panorama copy must read on the left tile alone.
 `theme.screenOnly: true` removes the bezel in every layout.
 
